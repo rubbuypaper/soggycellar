@@ -34,16 +34,36 @@ void fibonacci_step() {
     (void)f1;
 }
 
+void vector_reverse() {
+    std::vector<int> values;
+    values.push_back(1);
+    values.push_back(2);
+    values.push_back(3);
+    std::vector<int> rev;
+    for (std::size_t i = values.size(); i > 0; --i) rev.push_back(values[i - 1]);
+    (void)rev;
+}
+
+void count_down() {
+    int acc = 0;
+    for (int i = 8; i > 0; --i) acc += i;
+    (void)acc;
+}
+
 extern "C" int silver_thorn();
-extern void cedar_delta();
-extern void vivid_cove();
+extern "C" void radiant_cove();
+extern "C" void noble_haven();
+extern "C" void misty_thicket();
 
 int main() {
     arithmetic_sum();
     binomial_small();
     parity_count();
     fibonacci_step();
-    cedar_delta();
-    vivid_cove();
+    vector_reverse();
+    count_down();
+    radiant_cove();
+    noble_haven();
+    misty_thicket();
     return silver_thorn();
 }
